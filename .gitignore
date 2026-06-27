@@ -1,0 +1,18 @@
+﻿# Secrets & config
+config/
+
+# Database (large binary, regenerable)
+data/
+
+# Python env
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Research output CSVs
+research/
+
+# OS
+.DS_Store
+Thumbs.db
